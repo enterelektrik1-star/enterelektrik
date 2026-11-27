@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Enterelektrik melayani jasa pembuatan website, aplikasi PPOB, landing page, dan solusi digital dengan harga terjangkau.">
+  <title>Enterelektrik — Solusi Website & Aplikasi PPOB</title>
+  <style>
+    :root{--bg:#071426;--panel:#0d2038;--panel2:#102944;--text:#edf6ff;--muted:#a9bbcf;--cyan:#27d5e8;--blue:#3988ff;--line:rgba(255,255,255,.11);--radius:22px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#123c5d 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(7,20,38,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.2px;font-size:1.15rem}.logo{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),var(--blue));color:#041323;font-weight:950;font-size:1.25rem;box-shadow:0 8px 28px #27d5e844}
+    .navlinks{display:flex;align-items:center;gap:25px;color:var(--muted);font-size:.93rem}.navlinks a:hover{color:var(--cyan)}.menu{display:none}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:13px;font-weight:750;border:1px solid transparent;transition:.2s;cursor:pointer}.btn-primary{background:linear-gradient(100deg,var(--cyan),#58a8ff);color:#041323;box-shadow:0 10px 30px #27d5e82b}.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn-outline{border-color:var(--line);color:var(--text)}.btn-outline:hover{border-color:var(--cyan);color:var(--cyan)}
+    .hero{padding:92px 0 78px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:50px}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--cyan);background:#27d5e814;border:1px solid #27d5e83b;border-radius:99px;padding:7px 12px;font-size:.82rem;font-weight:700}.dot{width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 12px var(--cyan)}
+    h1{font-size:clamp(2.6rem,5.3vw,4.65rem);line-height:1.06;letter-spacing:-.055em;margin:22px 0}.gradient{background:linear-gradient(90deg,var(--cyan),#82b5ff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:1.1rem;color:var(--muted);max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 24px}.trust{color:var(--muted);font-size:.88rem}.trust b{color:var(--text)}
+    .visual{position:relative;min-height:390px;display:grid;place-items:center}.orb{position:absolute;width:300px;height:300px;border-radius:50%;background:linear-gradient(135deg,#27d5e84a,#3988ff24);filter:blur(3px);box-shadow:0 0 100px #27d5e829}.mock{position:relative;width:min(100%,420px);padding:22px;border:1px solid #ffffff25;border-radius:25px;background:linear-gradient(145deg,#153653eF,#0b1a30f2);box-shadow:0 30px 90px #0008;transform:rotate(2deg)}.mock-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line);font-weight:800}.lights{display:flex;gap:5px}.lights i{width:7px;height:7px;border-radius:50%;background:#5b7894}.mock-label{color:var(--muted);font-size:.82rem;margin:20px 0 5px}.mock-title{font-size:1.55rem;font-weight:850}.mock-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.mock-card{padding:15px;border-radius:15px;background:#ffffff0b;border:1px solid var(--line)}.mock-card strong{display:block;font-size:1.2rem}.mock-card span{font-size:.78rem;color:var(--muted)}.spark{color:var(--cyan);font-size:1.4rem}
+    section{padding:74px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.kicker{color:var(--cyan);font-weight:800;text-transform:uppercase;letter-spacing:.13em;font-size:.75rem}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;letter-spacing:-.04em;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:25px;border-radius:var(--radius);background:linear-gradient(150deg,#102944,#0b1d33);border:1px solid var(--line);transition:.2s}.card:hover{transform:translateY(-5px);border-color:#27d5e866}.icon{width:49px;height:49px;display:grid;place-items:center;border-radius:15px;background:#27d5e817;color:var(--cyan);font-size:1.4rem;margin-bottom:18px}.card h3{margin:0 0 8px;font-size:1.15rem}.card p{color:var(--muted);font-size:.94rem;margin:0}.tag{display:inline-block;margin-top:17px;color:var(--cyan);font-size:.82rem;font-weight:750}
+    .feature{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.feature-box{padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,#102944,#0a1a2e)}.feature-box h3{margin:0 0 16px}.checklist{display:grid;gap:13px}.check{display:flex;gap:11px;color:var(--muted)}.check b{color:var(--cyan)}.steps{display:grid;gap:14px}.step{display:flex;gap:15px;align-items:flex-start}.num{flex:0 0 34px;height:34px;border-radius:11px;display:grid;place-items:center;background:#27d5e81a;color:var(--cyan);font-weight:850}.step h3{font-size:1rem;margin:0 0 3px}.step p{margin:0;color:var(--muted);font-size:.9rem}
+    .cta{padding:42px;border-radius:28px;border:1px solid #27d5e84a;background:radial-gradient(circle at 90% 10%,#3988ff36,transparent 35%),linear-gradient(120deg,#10334d,#0b2039);display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:clamp(1.8rem,3.5vw,2.7rem);line-height:1.15;margin:8px 0}.cta p{color:var(--muted);margin:0;max-width:600px}
+    .faq{max-width:820px;margin:auto}.faq details{padding:18px 20px;border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;font-weight:750}.faq details p{color:var(--muted);margin:12px 0 0}
+    footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:var(--text)}
+    .wa-float{position:fixed;right:22px;bottom:22px;z-index:9;border-radius:99px;padding:13px 18px;background:#19c875;color:#042417;font-weight:850;box-shadow:0 10px 30px #0006}
+    @media(max-width:800px){.navlinks{display:none}.menu{display:inline-flex}.hero{grid-template-columns:1fr;padding:65px 0 45px;gap:20px}.visual{min-height:330px}.cards{grid-template-columns:1fr 1fr}.feature{grid-template-columns:1fr;gap:25px}.cta{align-items:flex-start;flex-direction:column}}
+    @media(max-width:540px){.wrap{width:min(100% - 30px,1120px)}nav{height:66px}.navlinks{display:none}.hero{padding-top:52px}h1{font-size:2.7rem}.cards{grid-template-columns:1fr}.visual{min-height:300px}.mock{padding:17px}.cta{padding:27px 22px}section{padding:55px 0}.wa-float{right:14px;bottom:14px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home"><span class="logo">E</span><span>Enterelektrik</span></a>
+    <div class="navlinks"><a href="#layanan">Layanan</a><a href="#keunggulan">Keunggulan</a><a href="#proses">Cara Kerja</a><a href="#faq">FAQ</a></div>
+    <a class="btn btn-primary" href="#kontak">Konsultasi Gratis ↗</a>
+  </nav>
+</header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> Solusi digital untuk bisnis Anda</span>
+      <h1>Wujudkan Ide Digital Jadi <span class="gradient">Lebih Mudah.</span></h1>
+      <p class="lead">Butuh website profesional atau aplikasi PPOB? Enterelektrik siap membantu membangun solusi digital yang fungsional, modern, dan ramah anggaran.</p>
+      <div class="actions"><a class="btn btn-primary" href="#kontak">Mulai Konsultasi <span>→</span></a><a class="btn btn-outline" href="#layanan">Lihat Layanan</a></div>
+      <div class="trust">✦ <b>Harga terjangkau</b> · Komunikasi mudah · Solusi sesuai kebutuhan</div>
+    </div>
+    <div class="visual" aria-label="Ilustrasi dashboard layanan digital">
+      <div class="orb"></div>
+      <div class="mock">
+        <div class="mock-top"><span>ENTER ELEKTRIK <span class="spark">✦</span></span><span class="lights"><i></i><i></i><i></i></span></div>
+        <div class="mock-label">DIGITAL SOLUTION DASHBOARD</div><div class="mock-title">Bangun. Kembangkan. Tumbuh.</div>
+        <div class="mock-grid"><div class="mock-card"><strong>WEB</strong><span>Website bisnis & toko online</span></div><div class="mock-card"><strong>PPOB</strong><span>Transaksi digital terintegrasi</span></div><div class="mock-card"><strong>API</strong><span>Integrasi layanan</span></div><div class="mock-card"><strong>24/7*</strong><span>Akses layanan online</span></div></div>
+        <div class="mock-label">*Ketersediaan mengikuti layanan dan penyedia terkait.</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="layanan">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Layanan kami</div><h2>Semua kebutuhan digital, <span class="gradient">satu tempat.</span></h2><p>Pilih layanan sesuai kebutuhan usaha, komunitas, maupun proyek pribadi Anda.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">⌘</div><h3>Jasa Pembuatan Website</h3><p>Website profil bisnis, company profile, landing page, portal informasi, hingga toko online dengan desain responsif.</p><a class="tag" href="#kontak">Konsultasikan proyek →</a></article>
+        <article class="card"><div class="icon">▣</div><h3>Aplikasi PPOB</h3><p>Pengembangan aplikasi transaksi digital untuk kebutuhan pulsa, paket data, token listrik, pembayaran, dan produk digital lain sesuai integrasi yang tersedia.</p><a class="tag" href="#kontak">Diskusikan kebutuhan →</a></article>
+        <article class="card"><div class="icon">⌁</div><h3>Integrasi API & Sistem</h3><p>Menghubungkan website atau aplikasi dengan API pihak ketiga, dashboard admin, serta alur data sesuai kebutuhan proyek.</p><a class="tag" href="#kontak">Tanyakan layanan →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="keunggulan">
+    <div class="wrap feature">
+      <div><div class="kicker">Kenapa Enterelektrik?</div><h2 style="font-size:clamp(2rem,4vw,3rem);line-height:1.15;letter-spacing:-.04em">Teknologi yang tepat, tanpa membuat anggaran membengkak.</h2><p style="color:var(--muted)">Kami mengutamakan kebutuhan proyek, komunikasi yang jelas, dan solusi yang dapat dikembangkan bertahap.</p>
+        <div class="checklist"><div class="check"><b>✓</b><span>Biaya dapat disesuaikan dengan fitur dan ruang lingkup pekerjaan.</span></div><div class="check"><b>✓</b><span>Tampilan responsif untuk desktop, tablet, dan ponsel.</span></div><div class="check"><b>✓</b><span>Struktur proyek rapi agar lebih mudah dikelola dan dikembangkan.</span></div><div class="check"><b>✓</b><span>Dapat menggunakan GitHub dan Cloudflare untuk alur publikasi website statis.</span></div></div>
+      </div>
+      <div class="feature-box"><h3>Teknologi pendukung</h3><div class="steps">
+        <div class="step"><div class="num">GH</div><div><h3>GitHub</h3><p>Menyimpan source code, mengelola versi, dan memudahkan pembaruan proyek.</p></div></div>
+        <div class="step"><div class="num">CF</div><div><h3>Cloudflare Pages</h3><p>Mempublikasikan website statis melalui proses deployment dari repository Git.</p></div></div>
+        <div class="step"><div class="num">API</div><div><h3>Integrasi layanan</h3><p>Untuk aplikasi yang memerlukan backend, database, atau API, arsitektur dan hosting server disesuaikan dengan kebutuhan.</p></div></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="proses">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Alur pengerjaan</div><h2>Dari konsultasi sampai online.</h2><p>Proses dibuat sederhana agar Anda mengetahui tahapan pekerjaan sejak awal.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">01</div><h3>Konsultasi</h3><p>Ceritakan ide, tujuan, fitur, dan contoh tampilan yang Anda inginkan.</p></article>
+        <article class="card"><div class="icon">02</div><h3>Penawaran & Pengerjaan</h3><p>Kami susun ruang lingkup, estimasi biaya, dan waktu pengerjaan untuk disepakati.</p></article>
+        <article class="card"><div class="icon">03</div><h3>Review & Publikasi</h3><p>Anda meninjau hasil. Setelah disetujui, website dipublikasikan sesuai konfigurasi hosting.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="wrap"><div class="cta"><div><div class="kicker">Siap memulai?</div><h2>Punya ide website atau aplikasi PPOB?</h2><p>Konsultasikan kebutuhan Anda. Dapatkan pembahasan fitur dan estimasi biaya sebelum proyek dimulai.</p></div><a class="btn btn-primary wa-link" href="#" target="_blank" rel="noopener">Chat WhatsApp ↗</a></div></div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap"><div class="section-head"><div class="kicker">FAQ</div><h2>Pertanyaan yang sering diajukan</h2></div>
+      <div class="faq">
+        <details><summary>Apakah harga pembuatan website bisa disesuaikan?</summary><p>Bisa. Biaya mengikuti jenis website, jumlah halaman, fitur, integrasi, dan kebutuhan desain. Hubungi kami untuk mendapatkan estimasi.</p></details>
+        <details><summary>Apakah website bisa menggunakan GitHub dan Cloudflare?</summary><p>Bisa. Untuk website statis seperti landing page dan company profile, source code dapat dikelola di GitHub dan dipublikasikan melalui Cloudflare Pages.</p></details>
+        <details><summary>Apakah aplikasi PPOB cukup di-hosting di Cloudflare Pages?</summary><p>Tidak selalu. Cloudflare Pages cocok untuk frontend statis. Backend, database, autentikasi, dan pemrosesan transaksi PPOB memerlukan layanan server atau platform backend yang sesuai.</p></details>
+        <details><summary>Apakah bisa menambahkan fitur setelah website selesai?</summary><p>Bisa dibicarakan sebagai pengembangan lanjutan. Fitur, biaya, dan jadwal tambahan akan disepakati terlebih dahulu.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div><strong>Enterelektrik</strong><br>Solusi Website & Aplikasi PPOB</div><div>© <span id="year"></span> Enterelektrik. All rights reserved.</div></div></footer>
+<a class="wa-float wa-link" href="#" target="_blank" rel="noopener" aria-label="Hubungi Enterelektrik melalui WhatsApp">WhatsApp ↗</a>
+<script>
+  // GANTI nomor di bawah dengan nomor WhatsApp aktif, format internasional tanpa + atau spasi.
+  const WHATSAPP_NUMBER = "6281234567890";
+  const WHATSAPP_MESSAGE = "Halo Enterelektrik, saya ingin konsultasi pembuatan website atau aplikasi PPOB.";
+  const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
+  document.querySelectorAll(".wa-link").forEach(link => link.href = waUrl);
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
